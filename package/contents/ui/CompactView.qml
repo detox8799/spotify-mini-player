@@ -45,12 +45,15 @@ Item {
 
     RowLayout {
         anchors.fill: parent
-        anchors.margins: 3
-        anchors.bottomMargin: 7
+        anchors.leftMargin: 3
+        anchors.rightMargin: 3
         spacing: Kirigami.Units.smallSpacing * 2
 
         Item {
+            id: artBox
             Layout.fillHeight: true
+            Layout.topMargin: 3
+            Layout.bottomMargin: 3
             Layout.preferredWidth: height
             Kirigami.ShadowedImage {
                 id: art
@@ -69,7 +72,9 @@ Item {
             }
         }
         ColumnLayout {
+            id: labels
             Layout.fillWidth: true
+            Layout.bottomMargin: 6
             spacing: 0
             PC3.Label {
                 Layout.fillWidth: true
@@ -93,14 +98,15 @@ Item {
         Controls {
             visible: !!compact.player
             player: compact.player
+            Layout.bottomMargin: 4
         }
     }
 
-    // Inset so the line stays clear of rounded panel corners (up to about 18 px).
+    // Starts beside the art, and ends short of rounded panel corners (up to about 18 px).
     Rectangle {
         anchors {
             left: parent.left; right: parent.right; bottom: parent.bottom
-            leftMargin: 14; rightMargin: 14; bottomMargin: 3
+            leftMargin: labels.x + 3; rightMargin: 14; bottomMargin: 1
         }
         height: 2
         radius: 1
