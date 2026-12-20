@@ -1,0 +1,13 @@
+{
+  "KPlugin": {
+    "Id": "local.spotify.panelplayer",
+    "Name": "Spotify Mini Player",
+    "Description": "Spotify controls for the panel",
+    "Icon": "spotify-launcher",
+    "Category": "Multimedia",
+    "Version": "1.3",
+    "License": "MIT"
+  },
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

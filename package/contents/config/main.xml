@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="progressColor" type="Color"><default>#2de2e6</default></entry>
+    <entry name="useGradient" type="Bool"><default>true</default></entry>
+    <entry name="progressEndColor" type="Color"><default>#fa1bf8</default></entry>
+    <entry name="playerWidth" type="Int"><default>280</default><min>180</min><max>600</max></entry>
+  </group>
+</kcfg>
