@@ -46,7 +46,7 @@ Item {
     RowLayout {
         anchors.fill: parent
         anchors.margins: 3
-        anchors.bottomMargin: 5
+        anchors.bottomMargin: 7
         spacing: Kirigami.Units.smallSpacing * 2
 
         Item {
@@ -96,8 +96,12 @@ Item {
         }
     }
 
+    // Inset so the line stays clear of rounded panel corners (up to about 18 px).
     Rectangle {
-        anchors { left: parent.left; right: parent.right; bottom: parent.bottom }
+        anchors {
+            left: parent.left; right: parent.right; bottom: parent.bottom
+            leftMargin: 14; rightMargin: 14; bottomMargin: 3
+        }
         height: 2
         radius: 1
         visible: !!compact.player && compact.player.length > 0
